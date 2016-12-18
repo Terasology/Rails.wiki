@@ -14,31 +14,31 @@ ___
 Use `give Rails:Rails` to get more track as needed.  
 
 ###Corner Joint
-[[https://github.com/jellysnake/Test-asology/wiki/Corner.gif]]
+[[Corner.gif]]
 
 1. Place three rails in an elbow bend
 2. Check the centre rail has changed to a bend
 
 ###Tee Joint
-[[https://github.com/jellysnake/Test-asology/wiki/T.gif]]
+[[T.gif]]
 
 1. Place four rails in a T-shape
 2. Check that the centre rail has turned into a junction
 
 ###Straight Track
-[[https://github.com/jellysnake/Test-asology/wiki/Straight.gif]]
+[[Straight.gif]]
 
 1. Place three rails in a straight line
 2. Check they all snap to face the same way
 
 ###Sloped Track
-[[https://github.com/jellysnake/Test-asology/wiki/Slope.gif]]
+[[Slope.gif]]
 
 1. Place three tracks in a line, with the end one elevated on one block
 2. Verify the middle track is sloped upwards towards the elevated block
 
 ###Inverted Tee
-[[https://github.com/jellysnake/Test-asology/wiki/Invert%20T.gif]]
+[[Invert%20T.gif]]
 
 1. Create a Tee joint as detailed [Above](#tee-joint)
 2. Press `e` on it with the spanner
