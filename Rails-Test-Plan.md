@@ -1,6 +1,6 @@
 NOTE: Track joins are only detected on block updates at the moment. Until this is fixed you will need to trigger one by breaking a block adjacent to the track to update. This is shown in the gifs
 
-##Setup Test  
+## Setup Test  
 Verify the game does not crash or hang at any of the following steps.
 
 1. Download or update the Rails Module
@@ -10,34 +10,34 @@ Verify the game does not crash or hang at any of the following steps.
 
 ___
 
-##Rail Position Tests
+## Rail Position Tests
 Use `give Rails:Rails` to get more track as needed.  
 
-###Corner Joint
+### Corner Joint
 [[images/Corner.gif]]
 
 1. Place three rails in an elbow bend
 2. Check the centre rail has changed to a bend
 
-###Tee Joint
+### Tee Joint
 [[images/T.gif]]
 
 1. Place four rails in a T-shape
 2. Check that the centre rail has turned into a junction
 
-###Straight Track
+### Straight Track
 [[images/Straight.gif]]
 
 1. Place three rails in a straight line
 2. Check they all snap to face the same way
 
-###Sloped Track
+### Sloped Track
 [[images/Slope.gif]]
 
 1. Place three tracks in a line, with the end one elevated on one block
 2. Verify the middle track is sloped upwards towards the elevated block
 
-###Inverted Tee
+### Inverted Tee
 [[images/InvertT.gif]]
 
 1. Create a Tee joint as detailed [Above](#tee-joint)
@@ -48,9 +48,9 @@ Use `give Rails:Rails` to get more track as needed.
 
 ___
 
-##Vehicle Tests
+## Vehicle Tests
 
-###Locomotive
+### Locomotive
 
 1. Place tracks in a small loop (eg 4x8 blocks)
 2. Place a Locomotive on the loop
@@ -61,7 +61,7 @@ ___
 7. Verify it quickly stops
 8. Left click the locomotive and verify it is destroyed
 
-###Minecart
+### Minecart
 
 1. Place tracks in a small loop (eg 4x8 blocks)
 2. Place a minecart on the loop
@@ -76,7 +76,7 @@ ___
 11. Destroy the cart by left clicking it
 12. Verify the cart is destroyed
 
-##Linkage
+## Linkage
 
 1. Place tracks in a small loop (eg 4x8 blocks)
 2. Place a locomotive on the track
