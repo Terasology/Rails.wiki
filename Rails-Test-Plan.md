@@ -1,12 +1,14 @@
-NOTE: Track joins are only detected on block updates at the moment. Until this is fixed you will need to trigger one by breaking a block adjacent to the track to update. This is shown in the gifs
+NOTE: 
+1.Right click to place an item and left click to destroy an item. Press W to move forward, A to move left, D to move right, S to move backwards and Space Bar to jump. Use the number keys 0-9 to toggle through inventory
+
+2.Track joins are only detected on block updates in some cases. Until this is fixed you might need to trigger one by breaking a block adjacent to the track to update. This is shown in the gifs
 
 ## Setup Test  
 Verify the game does not crash or hang at any of the following steps.
 
-1. Download or update the Rails Module
-2. Create a new world with only it an it's dependencies active
-3. Verify the world is created and loads.
-4. Verify your inventory contains 1 Locomotive, 1 Minecart, 1 Spanner and 99 Rails.
+1. Create a new world with only rails and its dependencies active from the modules.
+2. Verify the world is created and loads.
+3. Verify your inventory contains 1 Minecart, 1 Spanner and 99 Rails.
 
 ___
 
@@ -37,6 +39,14 @@ Use `give Rails:Rails` to get more track as needed.
 1. Place three tracks in a line, with the end one elevated on one block
 2. Verify the middle track is sloped upwards towards the elevated block
 
+### Double Slope
+![Double-Slope](https://gist.githubusercontent.com/Bidi92/99e5bd28b9cd84540dc87e270ff3965f/raw/78ae08d212b687ff3947a5a34802c78ce67ba384/Double-Slope.png)
+
+1. Create a ‘staircase’ of 2 or more blocks with an elevation of one block between blocks on the staircase
+2. Place three or more rails in a line
+3. Verify that the tracks connect and are sloped upwards towards the elevated block before
+it
+
 ### Inverted Tee
 [[images/InvertT.gif]]
 
@@ -50,16 +60,6 @@ ___
 
 ## Vehicle Tests
 
-### Locomotive
-
-1. Place tracks in a small loop (eg 4x8 blocks)
-2. Place a Locomotive on the loop
-3. Verify it appears and is on the tracks
-4. Activate it by pressing `e` over it
-5. Verify it moves around the loop smoothly without pausing or de-railing
-6. Deactivate it by pressing `e` again over it
-7. Verify it quickly stops
-8. Left click the locomotive and verify it is destroyed
 
 ### Minecart
 
@@ -76,24 +76,15 @@ ___
 11. Destroy the cart by left clicking it
 12. Verify the cart is destroyed
 
-## Linkage
+### Minecart Halt
+![DS](https://gist.githubusercontent.com/Bidi92/99e5bd28b9cd84540dc87e270ff3965f/raw/78ae08d212b687ff3947a5a34802c78ce67ba384/Cart-stopping.png)
 
-1. Place tracks in a small loop (eg 4x8 blocks)
-2. Place a locomotive on the track
-3. Place a minecart behind the locomotive
-4. Equip the spanner
-5. Right click the locomotive
-6. Verify the cart turns green when you hover over it
-7. Right click the cart
-8. Un-equip the spanner
-9. Press `e` on the locomotive
-10. Verify both it and the cart start moving
-11. Press `e` on the locomotive again
-12. Verify both it and the cart stop moving
-13. Equip the spanner again
-14. Right click on the locomotive
-15. Verify the cart turns red when you hover over it.
-16. Right click the minecart
-17. Un-equip the spanner
-18. Press `e` on the locomotive
-19. Verify only the locomotive moves
+1. Place tracks in a straight line
+2. Leave one block ahead(gap) of the straight line and place one track in front of the gap
+3. Place a minecart on the straight line track
+4. Enter it by pressing ‘e’ over it
+5. Verify you enter the cart
+6. Move the cart by holding the forward arrow
+7. Verify that the cart stops when reaching the gap and does not move onto the track ahead
+of the gap
+
