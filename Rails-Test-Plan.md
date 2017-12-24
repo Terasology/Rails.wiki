@@ -84,7 +84,7 @@ ___
 3. Place a minecart on the straight line track
 4. Enter it by pressing ‘e’ over it
 5. Verify you enter the cart
-6. Move the cart by holding the forward arrow
+6. ~~Move the cart by holding the forward arrow~~
 7. Verify that the cart stops when reaching the gap and does not move onto the track ahead
 of the gap
 
