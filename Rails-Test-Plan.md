@@ -1,4 +1,4 @@
-# Controls 
+# Controls
 - Right-click to place an item and left click to destroy an item. Press  `W` to move forward, `A` to move left, `D` to move right, `S` to move backward and `Space Bar` to jump. Use the number keys 0-9 to toggle through inventory.
 - Track joins are only detected on block updates in some cases. Even though this is fixed, you might need to trigger one by breaking a block adjacent to the track to update. This is shown in the GIFs below.
 
